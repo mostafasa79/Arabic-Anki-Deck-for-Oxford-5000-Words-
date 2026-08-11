@@ -80,9 +80,9 @@ Cards by part of speech and CEFR level:
 
 ## Status
 
-The deck is usable but not fully audited. You may still find missing senses, incomplete examples, or phrasing issues. Fixes are ongoing — see [Contributing](#contributing).
+The content (meanings and examples) was generated with AI. Overall quality is generally good, with some entries being excellent and precise, but it hasn't gone through a full human review yet — so you may occasionally find an inaccurate or missing meaning, a thin example, or a phrasing issue. Review is ongoing — see [Contributing](#contributing).
 
-Example translations are contextual, not word-for-word. The Arabic under each English sentence conveys the sentence's meaning, not a literal mapping.
+Example translations are contextual, not word-for-word: the Arabic under each English sentence conveys the sentence's meaning rather than a literal mapping.
 
 ## Contributing
 
