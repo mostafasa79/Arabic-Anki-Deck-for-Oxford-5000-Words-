@@ -1,31 +1,31 @@
-# Oxford 5000 Anki Deck (عربي)
+# Oxford 5000 Anki Deck (Arabic)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
-[![Status](https://img.shields.io/badge/status-work%20in%20progress-orange.svg)](#الحالة)
+[![Status](https://img.shields.io/badge/status-work%20in%20progress-orange.svg)](#status)
 
-ديك [Anki](https://apps.ankiweb.net/) يغطي 4,955 كلمة من قوائم Oxford 3000/5000 (مقسّمة إلى 6,188 بطاقة حسب نوع الكلمة)، بمعاني عربية وأمثلة مترجمة حسب السياق. مبني للمتعلمين الناطقين بالعربية.
+An [Anki](https://apps.ankiweb.net/) deck covering the 4,955 words of Oxford University Press's Oxford 3000/5000 lists (split into 6,188 cards by part of speech), with Arabic definitions and contextually translated examples. Built for Arabic-speaking English learners.
 
-[English](./README.md)
+[العربية](./README.ar.md)
 
-## المحتويات
+## Contents
 
-- [المميزات](#المميزات)
-- [البنية](#البنية)
-- [الإحصائيات](#الإحصائيات)
-- [البيانات](#البيانات)
-- [الاستخدام](#الاستخدام)
-- [الحالة](#الحالة)
-- [المساهمة](#المساهمة)
-- [الترخيص](#الترخيص)
+- [Features](#features)
+- [Structure](#structure)
+- [Stats](#stats)
+- [Data](#data)
+- [Usage](#usage)
+- [Status](#status)
+- [Contributing](#contributing)
+- [License](#license)
 
-## المميزات
+## Features
 
-- تغطية كاملة لـ Oxford 3000 (A1–B2) و Oxford 5000 (B2–C1)، مستويات A1–C1.
-- تنظيم حسب نوع الكلمة ثم المستوى.
-- معنى عربي واحد لكل معنى فرعي، ومثال مترجم واحد لكل معنى.
-- تصميم بطاقات Dark Mode.
+- Full Oxford 3000 (A1–B2) and Oxford 5000 (B2–C1) coverage, CEFR A1–C1.
+- Organized by part of speech, then level.
+- One Arabic meaning per sense, one translated example per meaning.
+- Dark mode card styling.
 
-## البنية
+## Structure
 
 ```
 Oxford 5000
@@ -36,67 +36,67 @@ Oxford 5000
 └── Function Words → A1, A2, B1, B2, C1
 ```
 
-كل بطاقة تحتوي على الحقول التالية:
+Each note has these fields:
 
-| الحقل | الوصف |
+| Field | Description |
 |---|---|
-| `Word` | الكلمة الإنجليزية |
-| `Level` | المستوى (A1–C1) |
-| `Category` | نوع الكلمة |
-| `POS` | نوع الكلمة بالعربي والإنجليزي، مثل `اسم — n.` |
-| `Content` | المعاني والأمثلة بصيغة HTML |
+| `Word` | English headword |
+| `Level` | CEFR level (A1–C1) |
+| `Category` | Part of speech |
+| `POS` | Bilingual POS label, e.g. `اسم — n.` |
+| `Content` | HTML meanings + examples |
 
-## الإحصائيات
+## Stats
 
-| المستوى | العدد |
+| Level | Count |
 |---|---|
-| كلمات فريدة (بدون تكرار) | 4,955 |
-| بطاقات (كل كلمة × نوعها) | 6,188 |
-| معاني (كل كلمة ليها أكتر من معنى فرعي حسب الاستخدام) | 7,344 |
-| أمثلة | 7,527 |
+| Unique words | 4,955 |
+| Cards (word × part of speech) | 6,188 |
+| Meanings (senses) | 7,344 |
+| Examples | 7,527 |
 
-الكلمة بتاخد بطاقة منفصلة لكل نوع (Part of Speech) تنتمي له — مثلاً كلمة "access" ليها بطاقة كاسم وبطاقة كفعل، فبتتحسب مرة واحدة في "الكلمات الفريدة" ومرتين في "البطاقات". وكل بطاقة ممكن تحتوي أكتر من معنى فرعي (مثلاً كلمة "bank" ليها معنى "ضفة نهر" ومعنى تاني "مصرف")، وكل معنى ممكن يكون ليه أكتر من مثال، وده سبب زيادة العدد كل ما نزلنا مستوى.
+A word gets one card per part of speech it belongs to — e.g. "access" appears as both a noun card and a verb card, counted once in "unique words" but twice in "cards." Each card can hold multiple meanings, and each meaning can hold multiple examples, which is why the counts grow at each level.
 
-توزيع البطاقات حسب نوع الكلمة والمستوى:
+Cards by part of speech and CEFR level:
 
-| النوع | A1 | A2 | B1 | B2 | C1 | الإجمالي |
+| Category | A1 | A2 | B1 | B2 | C1 | Total |
 |---|---|---|---|---|---|---|
-| أسماء | 501 | 512 | 434 | 803 | 792 | 3,042 |
-| أفعال | 188 | 206 | 219 | 408 | 375 | 1,396 |
-| صفات | 144 | 172 | 182 | 323 | 292 | 1,113 |
-| ظروف | 90 | 70 | 67 | 99 | 38 | 364 |
-| أدوات | 173 | 57 | 21 | 16 | 6 | 273 |
-| **الإجمالي** | | | | | | **6,188** |
+| Nouns | 501 | 512 | 434 | 803 | 792 | 3,042 |
+| Verbs | 188 | 206 | 219 | 408 | 375 | 1,396 |
+| Adjectives | 144 | 172 | 182 | 323 | 292 | 1,113 |
+| Adverbs | 90 | 70 | 67 | 99 | 38 | 364 |
+| Function Words | 173 | 57 | 21 | 16 | 6 | 273 |
+| **Total** | | | | | | **6,188** |
 
-## البيانات
+## Data
 
-`oxford5000.csv` هو الملف المصدري اللي مبني عليه الديك — صف لكل كلمة/معنى/مثال، ويُستخدم كمرجع أساسي عند التعديل على المحتوى. صف العناوين في الملف يوضح تعريف كل عمود.
+`oxford5000.csv` is the underlying dataset the deck is built from — one row per word/meaning/example, used as the source of truth for content edits. See its header row for column definitions.
 
-## الاستخدام
+## Usage
 
-1. حمّل [Anki](https://apps.ankiweb.net/).
-2. استورد `Oxford_5000_splite.apkg` (File → Import).
-3. ذاكر حسب المجلد، مثلاً `Oxford 5000::Nouns::A1`.
+1. Install [Anki](https://apps.ankiweb.net/).
+2. Import `Oxford_5000_splite.apkg` (File → Import).
+3. Study by deck, e.g. `Oxford 5000::Nouns::A1`.
 
-## الحالة
+## Status
 
-الديك جاهز للاستخدام لكن غير مدقق بالكامل. ممكن تلاقي معاني ناقصة أو أمثلة غير كافية أو أخطاء صياغية. التدقيق مستمر — راجع قسم [المساهمة](#المساهمة).
+The deck is usable but not fully audited. You may still find missing senses, incomplete examples, or phrasing issues. Fixes are ongoing — see [Contributing](#contributing).
 
-ترجمة الأمثلة سياقية وليست حرفية. النص العربي تحت كل جملة إنجليزية بينقل معنى الجملة، مش ترجمة كلمة بكلمة.
+Example translations are contextual, not word-for-word. The Arabic under each English sentence conveys the sentence's meaning, not a literal mapping.
 
-## المساهمة
+## Contributing
 
-المحتوى تحت المراجعة، فأي تصحيح أو تحسين مفيد — سواء ترجمة أدق، معنى ناقص، أو مثال أوضح.
+The content is still being reviewed, so corrections and improvements are welcome — better translations, missing meanings, clearer examples, or anything else you notice.
 
-خطوات المساهمة القياسية:
+Standard workflow:
 
-1. Fork للمستودع
-2. عدّل على نسختك، وافصل كل تعديل غير مرتبط في commit منفصل
-3. افتح Pull Request مع وصف مختصر للتغيير وسببه
+1. Fork the repo
+2. Make your changes, keeping unrelated edits in separate commits
+3. Open a Pull Request with a short description of what changed and why
 
-كل PR بيتراجع قبل الدمج. لو عندك ملاحظة بسيطة مش مستحقة PR كامل، افتح [Issue](../../issues) بدل كده وهنتابعها.
+PRs are reviewed before merging. For a quick note that doesn't need a full PR, open an [Issue](../../issues) instead.
 
-## الترخيص
+## License
 
-- قوائم الكلمات (Oxford 3000/5000) ملكية Oxford University Press، مستخدمة هنا كمرجع فقط.
-- المحتوى الأصلي (المعاني العربية، الأمثلة، التصميم، الكود) مرخّص بـ [MIT](./LICENSE).
+- Word lists (Oxford 3000/5000) are © Oxford University Press, used here for reference only.
+- Original content (Arabic meanings, examples, styling, code) is [MIT licensed](./LICENSE).
