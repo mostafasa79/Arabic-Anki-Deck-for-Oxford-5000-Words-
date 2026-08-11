@@ -75,7 +75,7 @@ Oxford 5000
 ## الاستخدام
 
 1. حمّل [Anki](https://apps.ankiweb.net/).
-2. استورد `Oxford_5000_splite.apkg` (File → Import).
+2. استورد `Oxford_5000.apkg` (File → Import).
 3. ذاكر حسب المجلد، مثلاً `Oxford 5000::Nouns::A1`.
 
 ## الحالة

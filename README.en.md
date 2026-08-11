@@ -75,7 +75,7 @@ Cards by part of speech and CEFR level:
 ## Usage
 
 1. Install [Anki](https://apps.ankiweb.net/).
-2. Import `Oxford_5000_splite.apkg` (File → Import).
+2. Import `Oxford_5000.apkg` (File → Import).
 3. Study by deck, e.g. `Oxford 5000::Nouns::A1`.
 
 ## Status
