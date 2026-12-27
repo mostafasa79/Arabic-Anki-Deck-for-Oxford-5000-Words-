@@ -13,6 +13,7 @@ An [Anki](https://apps.ankiweb.net/) deck covering the 4,955 words of Oxford Uni
 - [Structure](#structure)
 - [Stats](#stats)
 - [Data](#data)
+- [Versions](#versions)
 - [Usage](#usage)
 - [Status](#status)
 - [Contributing](#contributing)
@@ -46,7 +47,7 @@ Each note has these fields:
 | `POS` | Bilingual POS label, e.g. `اسم — n.` |
 | `Content` | HTML meanings + examples |
 
-## Stats
+## Stats (v1.0.0 baseline)
 
 | Level | Count |
 |---|---|
@@ -70,12 +71,19 @@ Cards by part of speech and CEFR level:
 
 ## Data
 
-`oxford-5000-v1.0.0.csv` is the underlying dataset the deck is built from — one row per word/meaning/example, used as the source of truth for content edits. See its header row for column definitions.
+`oxford-5000-v1.0.0.csv` is the complete source dataset for `v1.0.0` — one row per word/meaning/example. Version `v1.1.0` contains content improvements, documented at word/meaning level in `File_Changes_V1.1.0.csv`. This file is a change log, not a complete replacement dataset.
+
+## Versions
+
+| Version | Anki deck | Data / changes |
+|---|---|---|
+| `v1.1.0` (latest) | [Oxford-5000-v1.1.0.apkg](./Oxford-5000-v1.1.0.apkg) | [Change log](./File_Changes_V1.1.0.csv) |
+| `v1.0.0` | [Oxford-5000-v1.0.0.apkg](./Oxford-5000-v1.0.0.apkg) | [Complete dataset](./oxford-5000-v1.0.0.csv) |
 
 ## Usage
 
 1. Install [Anki](https://apps.ankiweb.net/).
-2. Import `Oxford-5000-v1.0.0.apkg` (File → Import).
+2. Import [Oxford-5000-v1.1.0.apkg](./Oxford-5000-v1.1.0.apkg) (File → Import).
 3. Study by deck, e.g. `Oxford 5000::Nouns::A1`.
 
 ## Status
