@@ -71,14 +71,18 @@ Cards by part of speech and CEFR level:
 
 ## Data
 
-`oxford-5000-v1.0.0.csv` is the complete source dataset for `v1.0.0` — one row per word/meaning/example. Version `v1.1.0` contains content improvements, documented at word/meaning level in `File_Changes_V1.1.0.csv`. This file is a change log, not a complete replacement dataset.
+`Oxford-5000-v1.1.0.apkg` is the complete Anki package for the improved `v1.1.0` deck. This is the file to import into Anki for studying.
+
+`File_Changes_V1.1.0.csv` is **not the deck or a replacement dataset**. It is a change log comparing `v1.1.0` with the `v1.0.0` data. It contains 1,896 change records with these columns: card number, word, level, part of speech, change description, meanings before, and meanings after. It documents added and revised meanings, translation and example edits, part-of-speech and label updates, and some card-level changes.
+
+`oxford-5000-v1.0.0.csv` remains the complete data file available for `v1.0.0`; do not treat the change log as its replacement.
 
 ## Versions
 
-| Version | Anki deck | Data / changes |
+| Version | Complete Anki package | Dataset / change log |
 |---|---|---|
-| `v1.1.0` (latest) | [Oxford-5000-v1.1.0.apkg](./Oxford-5000-v1.1.0.apkg) | [Change log](./File_Changes_V1.1.0.csv) |
-| `v1.0.0` | [Oxford-5000-v1.0.0.apkg](./Oxford-5000-v1.0.0.apkg) | [Complete dataset](./oxford-5000-v1.0.0.csv) |
+| `v1.1.0` (latest) | [Download improved deck](./Oxford-5000-v1.1.0.apkg) | [Changes from v1.0.0](./File_Changes_V1.1.0.csv) |
+| `v1.0.0` | [Download deck](./Oxford-5000-v1.0.0.apkg) | [Complete dataset](./oxford-5000-v1.0.0.csv) |
 
 ## Usage
 
