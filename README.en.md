@@ -71,23 +71,23 @@ Cards by part of speech and CEFR level:
 
 ## Data
 
-`Oxford-5000-v1.1.0.apkg` is the complete Anki package for the improved `v1.1.0` deck. This is the file to import into Anki for studying.
+`decks/Oxford-5000-v1.1.0.apkg` is the complete Anki package for the improved `v1.1.0` deck. This is the file to import into Anki for studying.
 
-`File_Changes_V1.1.0.csv` is **not the deck or a replacement dataset**. It is a change log comparing `v1.1.0` with the `v1.0.0` data. It contains 1,896 change records with these columns: card number, word, level, part of speech, change description, meanings before, and meanings after. It documents added and revised meanings, translation and example edits, part-of-speech and label updates, and some card-level changes.
+`changelogs/v1.1.0.csv` is **not the deck or a replacement dataset**. It is a change log comparing `v1.1.0` with the `v1.0.0` data. It contains 1,896 change records with these columns: card number, word, level, part of speech, change description, meanings before, and meanings after. It documents added and revised meanings, translation and example edits, part-of-speech and label updates, and some card-level changes.
 
-`oxford-5000-v1.0.0.csv` remains the complete data file available for `v1.0.0`; do not treat the change log as its replacement.
+`data/oxford-5000-v1.0.0.csv` remains the complete data file available for `v1.0.0`; do not treat the change log as its replacement.
 
 ## Versions
 
 | Version | Complete Anki package | Dataset / change log |
 |---|---|---|
-| `v1.1.0` (latest) | [Download improved deck](./Oxford-5000-v1.1.0.apkg) | [Changes from v1.0.0](./File_Changes_V1.1.0.csv) |
-| `v1.0.0` | [Download deck](./Oxford-5000-v1.0.0.apkg) | [Complete dataset](./oxford-5000-v1.0.0.csv) |
+| `v1.1.0` (latest) | [Download improved deck](./decks/Oxford-5000-v1.1.0.apkg) | [Changes from v1.0.0](./changelogs/v1.1.0.csv) |
+| `v1.0.0` | [Download deck](./decks/Oxford-5000-v1.0.0.apkg) | [Complete dataset](./data/oxford-5000-v1.0.0.csv) |
 
 ## Usage
 
 1. Install [Anki](https://apps.ankiweb.net/).
-2. Import [Oxford-5000-v1.1.0.apkg](./Oxford-5000-v1.1.0.apkg) (File → Import).
+2. Import [Oxford-5000-v1.1.0.apkg](./decks/Oxford-5000-v1.1.0.apkg) (File → Import).
 3. Study by deck, e.g. `Oxford 5000::Nouns::A1`.
 
 ## Status
